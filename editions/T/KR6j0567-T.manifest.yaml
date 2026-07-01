@@ -1,0 +1,288 @@
+canonical_identifier: bkk:krp/KR6j0567/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0567/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 種種雜呪經
+  identifiers:
+    krp: KR6j0567
+    cbeta: T21n1337
+    cbeta_old_id: T21n1337
+    authorityid: CA0004109
+    json_key: T1337
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1337.xml
+    old_id: T21n1337
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0567_000-T.yaml, hash: 'sha256:153a0071e927baee38ec5d648c8135489ee7654c122f286f54403446ca9a9d30'}
+  - {seq: 1, filename: KR6j0567_001-T.yaml, hash: 'sha256:c6ba06ef68b1d4245460e166615f6954a657c9cfefa5ce451f127fc4a158ae4d'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0567_000-T.markers.yaml, hash: 'sha256:e7b357ac99b72453a7953c6b5bc825a38b941f9468037251499f34df893cb71c'}
+  - {seq: 1, role: markers, filename: assets/KR6j0567_001-T.markers.yaml, hash: 'sha256:55ef4635b6d393301a8cfac152bbfef23b64bf1a9ba38e5fec7696cb16cfc1fb'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0567_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 2980
+  label: 種種雜呪經
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0567_T_001-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 法華經內咒六首
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0567_T_001-mulu-2
+    span:
+    - body
+    - 20
+    - 20
+  label: 第一藥王菩薩說
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0567_T_001-mulu-3
+    span:
+    - body
+    - 499
+    - 499
+  label: 第二勇施菩薩說
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0567_T_001-mulu-4
+    span:
+    - body
+    - 635
+    - 635
+  label: 第三毘沙門天王說
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0567_T_001-mulu-5
+    span:
+    - body
+    - 678
+    - 678
+  label: 第四持國天王說
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0567_T_001-mulu-6
+    span:
+    - body
+    - 774
+    - 774
+  label: 第五十羅剎女共說
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0567_T_001-mulu-7
+    span:
+    - body
+    - 825
+    - 825
+  label: 第六普賢菩薩說
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0567_T_001-mulu-8
+    span:
+    - body
+    - 1011
+    - 1011
+  label: 旋塔滅罪陀羅尼
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0567_T_001-mulu-9
+    span:
+    - body
+    - 1133
+    - 1133
+  label: 禮拜滅罪命終諸佛來迎咒
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0567_T_001-mulu-10
+    span:
+    - body
+    - 1240
+    - 1240
+  label: 供養三寶咒
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0567_T_001-mulu-11
+    span:
+    - body
+    - 1364
+    - 1364
+  label: 觀世音懺悔咒
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0567_T_001-mulu-12
+    span:
+    - body
+    - 1487
+    - 1487
+  label: 金剛咒蛇咒
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0567_T_001-mulu-13
+    span:
+    - body
+    - 1545
+    - 1545
+  label: 坐禪安隱咒
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0567_T_001-mulu-14
+    span:
+    - body
+    - 1641
+    - 1641
+  label: 咒腫咒
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0567_T_001-mulu-15
+    span:
+    - body
+    - 1737
+    - 1737
+  label: 金剛咒治惡鬼病
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0567_T_001-mulu-16
+    span:
+    - body
+    - 1894
+    - 1894
+  label: 千轉陀羅尼
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0567_T_001-mulu-17
+    span:
+    - body
+    - 2251
+    - 2251
+  label: 觀世音隨心咒四首
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0567_T_001-mulu-18
+    span:
+    - body
+    - 2259
+    - 2259
+  label: 第一滅罪清淨咒
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0567_T_001-mulu-19
+    span:
+    - body
+    - 2367
+    - 2367
+  label: 第二咒
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0567_T_001-mulu-20
+    span:
+    - body
+    - 2521
+    - 2521
+  label: 第三咒
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0567_T_001-mulu-21
+    span:
+    - body
+    - 2635
+    - 2635
+  label: 第四咒
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0567_T_001-mulu-22
+    span:
+    - body
+    - 2782
+    - 2782
+  label: 七俱胝佛神咒
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0567_T_001-mulu-23
+    span:
+    - body
+    - 2812
+    - 2812
+  label: 隨一切如來意神咒
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0567_T_001-mulu-24
+    span:
+    - body
+    - 2871
+    - 2871
+  label: 六字陀羅尼咒
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0567_T_001-mulu-25
+    span:
+    - body
+    - 2912
+    - 2912
+  label: 歸依三寶咒
+  type: mulu
+  level: 1
+hash: sha256:9acd67c8e9a848c57b211bbcbab9ef2c4ee1ab91f2c5f60b5593f992f182ba30
